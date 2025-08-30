@@ -24,10 +24,5 @@ The designs are created in SolidWorks, with basic simulations to evaluate suspen
 - **SolidWorks**: Used for creating both 2D and 3D suspension designs and simulations.
 - **SolidWorks Simulation**: Used for performance evaluation and testing under different conditions.
 
-## Installation
 
-To get started with this project, download the repository and open the files in SolidWorks.
-
-1. Clone the repository to your local machine:
-   ```bash
   
